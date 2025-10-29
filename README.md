@@ -64,3 +64,32 @@ It uses a global store created via `createStore()` with manual `subscribe()` to 
 - `cartReducer()` – Handles all cart operations
 
 ---
+
+
+
+
+
+
+
+
+<img width="1536" height="1024" alt="OUTPUT 1" src="https://github.com/user-attachments/assets/47e334cd-5fa6-48ef-a92a-a8adbf021fa1" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="633" height="590" alt="OUTPUT 1" src="https://github.com/user-attachments/assets/84d021e5-a158-4683-9a20-f63d070988d2" />
+
+
